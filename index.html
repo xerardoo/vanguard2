@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanguard Windows & Doors Inc. — Professional Installation for Contractors & Builders · Phoenix, AZ</title>
+  <meta name="description" content="Vanguard Windows and Doors Inc. delivers on-time, insured, code-compliant window and door installations across the Phoenix area. Serving contractors, house builders, and commercial fit-out teams. Request a free quote today." />
+  <!-- LocalBusiness Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Vanguard Windows and Doors Inc.",
+    "description": "Professional window and door installation for contractors, house builders, and commercial fit-out teams across the Phoenix area.",
+    "url": "https://vanguardwindowsanddoors.com",
+    "telephone": "+1-623-555-0100",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Phoenix",
+      "addressRegion": "AZ",
+      "addressCountry": "US"
+    },
+    "areaServed": "Phoenix Metropolitan Area",
+    "serviceType": "Window and Door Installation"
+  }
+  </script>
+  <style>
+    /* ── Design tokens ── */
+    :root {
+      --navy:      #1b2e52;
+      --navy-dark: #111e36;
+      --blue:      #3a6db5;
+      --blue-light:#5a9fd4;
+      --sky:       #deeaf8;
+      --white:     #ffffff;
+      --gray-100:  #f5f7fb;
+      --gray-200:  #e8ecf3;
+      --gray-500:  #6b7a99;
+      --gray-700:  #374260;
+      --text:      #1e2a40;
+      --radius:    8px;
+      --shadow:    0 4px 24px rgba(27,46,82,.12);
+      --transition:200ms ease;
+    }
+
+    /* ── Reset & base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+
+    /* ── Utilities ── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .section-label { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; }
+    .section-title { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 16px; }
+    .section-sub { font-size: 1.1rem; color: var(--gray-500); max-width: 600px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: var(--radius); font-size: 1rem; font-weight: 700; cursor: pointer; border: 2px solid transparent; transition: var(--transition); white-space: nowrap; }
+    .btn-primary { background: var(--blue); color: var(--white); border-color: var(--blue); }
+    .btn-primary:hover { background: var(--navy); border-color: var(--navy); }
+    .btn-outline { background: transparent; color: var(--white); border-color: rgba(255,255,255,.7); }
+    .btn-outline:hover { background: rgba(255,255,255,.12); border-color: var(--white); }
+    .btn-navy { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .btn-navy:hover { background: var(--navy-dark); border-color: var(--navy-dark); }
+
+    /* ── Topbar ── */
+    #topbar { position: sticky; top: 0; z-index: 100; background: var(--navy); box-shadow: 0 2px 12px rgba(0,0,0,.25); }
+    #topbar .container { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+    .topbar-logo { display: flex; align-items: center; gap: 12px; }
+    .topbar-logo img { height: 44px; width: 44px; object-fit: contain; border-radius: 4px; background: white; padding: 2px; }
+    .topbar-brand { color: var(--white); }
+    .topbar-brand strong { font-size: 1.05rem; font-weight: 800; letter-spacing: .03em; display: block; }
+    .topbar-brand span { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--blue-light); }
+    .topbar-right { display: flex; align-items: center; gap: 16px; }
+    .topbar-phone { color: var(--white); font-weight: 700; font-size: .95rem; display: flex; align-items: center; gap: 6px; opacity: .9; }
+    .topbar-phone:hover { opacity: 1; }
+    .topbar-phone svg { flex-shrink: 0; }
+    @media (max-width: 600px) {
+      .topbar-brand span { display: none; }
+      .topbar-phone span { display: none; }
+    }
+
+    /* ── Hero ── */
+    #hero {
+      min-height: 90vh;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, #1e3d73 100%);
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('img/498703117_122107723370864532_6754795144321436382_n.jpg') center/cover no-repeat;
+      opacity: .18;
+    }
+    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 80px 0; }
+    .hero-content { color: var(--white); }
+    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 100px; padding: 6px 16px; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--blue-light); margin-bottom: 24px; }
+    .hero-h1 { font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+    .hero-h1 em { font-style: normal; color: var(--blue-light); }
+    .hero-sub { font-size: 1.15rem; color: rgba(255,255,255,.75); margin-bottom: 36px; max-width: 480px; line-height: 1.7; }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-stats { display: flex; gap: 32px; margin-top: 48px; flex-wrap: wrap; }
+    .hero-stat strong { font-size: 2rem; font-weight: 900; color: var(--white); display: block; }
+    .hero-stat span { font-size: .8rem; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .06em; }
+    .hero-logo-card { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); border-radius: 16px; padding: 40px; display: flex; flex-direction: column; align-items: center; gap: 20px; backdrop-filter: blur(8px); }
+    .hero-logo-card img { width: 220px; height: 220px; object-fit: contain; }
+    .hero-logo-card p { color: rgba(255,255,255,.7); font-size: .9rem; text-align: center; line-height: 1.6; }
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-logo-card { display: none; }
+      #hero { min-height: auto; }
+    }
+
+    /* ── Why Vanguard ── */
+    #why { background: var(--gray-100); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-top: 48px; }
+    .why-card { background: var(--white); border-radius: 12px; padding: 32px; box-shadow: var(--shadow); border-top: 4px solid var(--blue); }
+    .why-icon { width: 52px; height: 52px; background: var(--sky); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .why-icon svg { color: var(--blue); }
+    .why-card h3 { font-size: 1.15rem; font-weight: 800; color: var(--navy); margin-bottom: 10px; }
+    .why-card p { color: var(--gray-500); font-size: .95rem; line-height: 1.65; }
+
+    /* ── Portfolio ── */
+    #portfolio { background: var(--white); }
+    .portfolio-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 40px; }
+    .filter-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-tab { padding: 8px 18px; border-radius: 100px; border: 2px solid var(--gray-200); background: var(--white); font-size: .875rem; font-weight: 600; color: var(--gray-500); cursor: pointer; transition: var(--transition); }
+    .filter-tab:hover, .filter-tab.active { border-color: var(--blue); background: var(--blue); color: var(--white); }
+    .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+    .portfolio-card { border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); cursor: pointer; transition: transform var(--transition), box-shadow var(--transition); }
+    .portfolio-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(27,46,82,.2); }
+    .portfolio-card img { width: 100%; height: 260px; object-fit: cover; transition: transform .4s ease; }
+    .portfolio-card:hover img { transform: scale(1.04); }
+    .portfolio-card-body { padding: 20px; background: var(--white); }
+    .portfolio-card-tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; background: var(--sky); color: var(--blue); padding: 4px 10px; border-radius: 100px; margin-bottom: 8px; }
+    .portfolio-card-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .portfolio-card-meta { font-size: .8rem; color: var(--gray-500); }
+
+    /* ── Lightbox ── */
+    #lightbox { position: fixed; inset: 0; z-index: 999; background: rgba(0,0,0,.9); display: none; align-items: center; justify-content: center; padding: 24px; }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 90vw; max-height: 85vh; object-fit: contain; border-radius: 8px; }
+    #lightbox-close { position: absolute; top: 20px; right: 24px; background: none; border: none; color: white; font-size: 2rem; cursor: pointer; line-height: 1; opacity: .7; }
+    #lightbox-close:hover { opacity: 1; }
+    #lightbox-caption { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,.7); color: white; padding: 10px 20px; border-radius: 100px; font-size: .9rem; text-align: center; white-space: nowrap; }
+
+    /* ── Trust / Testimonials ── */
+    #trust { background: var(--navy); color: var(--white); }
+    #trust .section-title { color: var(--white); }
+    #trust .section-sub { color: rgba(255,255,255,.6); }
+    .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 48px; }
+    .testimonial-card { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 28px; }
+    .testimonial-stars { color: #f5b942; font-size: 1.1rem; margin-bottom: 12px; letter-spacing: 2px; }
+    .testimonial-quote { font-size: .97rem; line-height: 1.7; color: rgba(255,255,255,.85); margin-bottom: 20px; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; color: white; flex-shrink: 0; }
+    .testimonial-name { font-weight: 700; font-size: .95rem; }
+    .testimonial-role { font-size: .8rem; color: rgba(255,255,255,.5); }
+    .badges-row { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 48px; padding-top: 48px; border-top: 1px solid rgba(255,255,255,.12); }
+    .badge-item { display: flex; align-items: center; gap: 10px; }
+    .badge-icon { width: 48px; height: 48px; background: rgba(255,255,255,.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .badge-text strong { display: block; font-size: .9rem; font-weight: 700; }
+    .badge-text span { font-size: .75rem; color: rgba(255,255,255,.5); }
+
+    /* ── Quote Form ── */
+    #quote { background: var(--gray-100); }
+    .quote-inner { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: start; }
+    .quote-info h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 800; color: var(--navy); margin-bottom: 16px; }
+    .quote-info p { color: var(--gray-500); margin-bottom: 24px; line-height: 1.7; }
+    .quote-bullets { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+    .quote-bullets li { display: flex; align-items: center; gap: 10px; font-size: .95rem; color: var(--gray-700); }
+    .quote-bullets li::before { content: '✓'; display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; background: var(--sky); color: var(--blue); border-radius: 50%; font-size: .75rem; font-weight: 800; flex-shrink: 0; }
+    .quote-contact-card { background: var(--navy); color: white; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+    .quote-contact-card a { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.05rem; color: white; transition: var(--transition); }
+    .quote-contact-card a:hover { color: var(--blue-light); }
+    .form-card { background: var(--white); border-radius: 16px; padding: 40px; box-shadow: var(--shadow); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label { font-size: .85rem; font-weight: 700; color: var(--navy); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea { width: 100%; padding: 12px 14px; border: 2px solid var(--gray-200); border-radius: var(--radius); font-size: .97rem; color: var(--text); background: var(--gray-100); transition: border-color var(--transition); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { outline: none; border-color: var(--blue); background: var(--white); }
+    .form-group input.error,
+    .form-group select.error,
+    .form-group textarea.error { border-color: #e04040; }
+    .field-error { font-size: .8rem; color: #e04040; display: none; }
+    .field-error.visible { display: block; }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .consent-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 20px; }
+    .consent-row input[type=checkbox] { margin-top: 3px; accent-color: var(--blue); width: 16px; height: 16px; flex-shrink: 0; cursor: pointer; }
+    .consent-row label { font-size: .85rem; color: var(--gray-500); cursor: pointer; }
+    .form-submit-btn { width: 100%; padding: 16px; font-size: 1rem; font-weight: 800; border-radius: var(--radius); background: var(--blue); color: white; border: none; cursor: pointer; transition: var(--transition); letter-spacing: .03em; }
+    .form-submit-btn:hover { background: var(--navy); }
+    .form-submit-btn:disabled { opacity: .6; cursor: not-allowed; }
+    #form-success { display: none; text-align: center; padding: 32px 0; }
+    #form-success .success-icon { font-size: 3rem; margin-bottom: 12px; }
+    #form-success h3 { font-size: 1.4rem; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    #form-success p { color: var(--gray-500); }
+    @media (max-width: 860px) {
+      .quote-inner { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (max-width: 560px) {
+      .form-row { grid-template-columns: 1fr; }
+      .form-card { padding: 24px; }
+    }
+
+    /* ── Map / Local ── */
+    #local { background: var(--white); }
+    .local-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .local-map { border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); height: 340px; background: var(--gray-200); display: flex; align-items: center; justify-content: center; }
+    .local-map iframe { width: 100%; height: 100%; border: none; }
+    .local-nap { display: flex; flex-direction: column; gap: 16px; }
+    .nap-item { display: flex; align-items: flex-start; gap: 14px; }
+    .nap-icon { width: 40px; height: 40px; background: var(--sky); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--blue); }
+    .nap-text strong { display: block; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+    .nap-text span, .nap-text a { font-size: .95rem; color: var(--gray-500); }
+    .nap-text a:hover { color: var(--blue); }
+    @media (max-width: 860px) {
+      .local-inner { grid-template-columns: 1fr; }
+      .local-map { height: 260px; }
+    }
+
+    /* ── Footer ── */
+    #footer { background: var(--navy-dark); color: rgba(255,255,255,.6); padding: 40px 0 24px; }
+    .footer-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; flex-wrap: wrap; margin-bottom: 32px; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; }
+    .footer-brand img { height: 48px; width: 48px; object-fit: contain; background: white; border-radius: 6px; padding: 3px; }
+    .footer-brand-text strong { display: block; color: white; font-weight: 800; }
+    .footer-brand-text span { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+    .footer-links a { font-size: .85rem; transition: var(--transition); }
+    .footer-links a:hover { color: white; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 24px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: .8rem; }
+
+    /* ── Scroll reveal ── */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     TOPBAR
+══════════════════════════════════ -->
+<header id="topbar">
+  <div class="container">
+    <a href="#hero" class="topbar-logo">
+      <img src="img/logo.jpg" alt="Vanguard Windows and Doors Inc. logo" />
+      <div class="topbar-brand">
+        <strong>VANGUARD</strong>
+        <span>Windows &amp; Doors Inc.</span>
+      </div>
+    </a>
+    <div class="topbar-right">
+      <a href="tel:+16235550100" class="topbar-phone" id="phone-click-top" aria-label="Call Vanguard">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1.03h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <span>(623) 555-0100</span>
+      </a>
+      <a href="#quote" class="btn btn-primary" style="padding:10px 20px;font-size:.875rem;">Request a Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Serving Phoenix Area Contractors &amp; Builders
+        </div>
+        <h1 class="hero-h1">
+          Window &amp; Door Installations<br/>
+          <em>Contractors Trust.</em>
+        </h1>
+        <p class="hero-sub">On-time, insured, and code-compliant installations for residential, commercial, and contractor projects across the Phoenix metro area.</p>
+        <div class="hero-ctas">
+          <a href="#quote" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+            Request a Quote
+          </a>
+          <a href="tel:+16235550100" class="btn btn-outline" id="phone-click-hero">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1.03h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Call Now
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>500+</strong>
+            <span>Projects Completed</span>
+          </div>
+          <div class="hero-stat">
+            <strong>10+</strong>
+            <span>Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <strong>100%</strong>
+            <span>Licensed &amp; Insured</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-logo-card">
+        <img src="img/logo.jpg" alt="Vanguard Windows and Doors Inc." />
+        <p>Professional window &amp; door installation<br/>serving the greater Phoenix area.</p>
+        <a href="#quote" class="btn btn-primary" style="margin-top:8px;">Get a Free Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     WHY VANGUARD
+══════════════════════════════════ -->
+<section id="why" class="section">
+  <div class="container">
+    <p class="section-label reveal">Why Choose Us</p>
+    <h2 class="section-title reveal">Built for Contractors &amp; Builders</h2>
+    <p class="section-sub reveal">We understand your deadlines, your inspections, and your need for a sub you can count on. Here's what sets Vanguard apart.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>On-Time Scheduling</h3>
+        <p>We show up when planned and finish on schedule — keeping your project on track and minimizing costly delays. Volume bookings get dedicated scheduling windows.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Certified &amp; Insured</h3>
+        <p>Fully licensed in Arizona, carrying general liability and workers' comp insurance. Every installation is code-compliant and ready to pass inspection the first time.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <h3>Volume &amp; Contract Pricing</h3>
+        <p>Special rates for builders and general contractors with ongoing project pipelines. One point of contact, predictable pricing, and a streamlined invoicing process.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Single-Point Responsibility</h3>
+        <p>One sub, one scope, zero coordination headaches. We handle measurement, delivery coordination, installation, and punch-list items — you deal with one team, not three.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Quality You Can See</h3>
+        <p>Our installations meet or exceed Arizona energy codes with proper sealing, flashing, and weatherproofing — reducing callbacks, warranty claims, and re-work costs.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Phoenix Area Expertise</h3>
+        <p>We know local AHJs, inspection standards, and supplier lead times. From Scottsdale spec homes to Mesa commercial fit-outs, we've done it in your market.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PORTFOLIO
+══════════════════════════════════ -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div class="portfolio-header">
+      <div>
+        <p class="section-label reveal">Our Work</p>
+        <h2 class="section-title reveal">Recent Installations</h2>
+        <p class="section-sub reveal">Every project delivered on schedule, to code, and built to last.</p>
+      </div>
+      <div class="filter-tabs reveal" role="tablist" aria-label="Portfolio filter">
+        <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+        <button class="filter-tab" data-filter="residential" role="tab" aria-selected="false">Residential</button>
+        <button class="filter-tab" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+        <button class="filter-tab" data-filter="contractor" role="tab" aria-selected="false">Contractor</button>
+      </div>
+    </div>
+
+    <div class="portfolio-grid" id="portfolio-grid">
+      <!-- Card 1 -->
+      <div class="portfolio-card reveal" data-category="residential"
+           data-img="img/498703117_122107723370864532_6754795144321436382_n.jpg"
+           data-caption="Luxury Residential — Scottsdale Pool Home, Black-Frame Sliding Doors, Phoenix AZ">
+        <img src="img/498703117_122107723370864532_6754795144321436382_n.jpg"
+             alt="Luxury residential window and sliding door installation — Scottsdale pool home, Phoenix AZ"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Residential</span>
+          <div class="portfolio-card-title">Scottsdale Luxury Pool Home</div>
+          <div class="portfolio-card-meta">Black-frame sliding glass doors · Phoenix, AZ · 2025</div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="portfolio-card reveal" data-category="residential"
+           data-img="img/506349068_122111811722885800_4652896069164671449_n.jpg"
+           data-caption="Residential Patio Doors — Modern Desert Home, Phoenix AZ">
+        <img src="img/506349068_122111811722885800_4652896069164671449_n.jpg"
+             alt="Residential patio door installation — modern desert home, Phoenix AZ"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Residential</span>
+          <div class="portfolio-card-title">Modern Desert Patio Doors</div>
+          <div class="portfolio-card-meta">Patio sliding doors · Scottsdale, AZ · 2025</div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="portfolio-card reveal" data-category="contractor"
+           data-img="img/9a7e3373-6118-4b57-90b2-6b956b86b113.jfif"
+           data-caption="Contractor New Build — Multi-Window Installation, Phoenix Metro">
+        <img src="img/9a7e3373-6118-4b57-90b2-6b956b86b113.jfif"
+             alt="Contractor new build window installation — Phoenix metro area"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Contractor</span>
+          <div class="portfolio-card-title">New Construction Build-Out</div>
+          <div class="portfolio-card-meta">Multi-unit windows &amp; doors · Phoenix, AZ · 2025</div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="portfolio-card reveal" data-category="residential"
+           data-img="img/9e07fa97-6099-4b7d-bbd5-8f00984fef43.jfif"
+           data-caption="Residential Window Replacement — Phoenix Home Renovation">
+        <img src="img/9e07fa97-6099-4b7d-bbd5-8f00984fef43.jfif"
+             alt="Residential window replacement — Phoenix home renovation"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Residential</span>
+          <div class="portfolio-card-title">Phoenix Home Renovation</div>
+          <div class="portfolio-card-meta">Window replacement · Phoenix, AZ · 2024</div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="portfolio-card reveal" data-category="commercial"
+           data-img="img/c242b868-d258-4959-bdf4-99a6d141ea2f.jfif"
+           data-caption="Commercial Office Fit-Out — Storefront Windows &amp; Doors, Tempe AZ">
+        <img src="img/c242b868-d258-4959-bdf4-99a6d141ea2f.jfif"
+             alt="Commercial office storefront window and door installation — Tempe AZ"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Commercial</span>
+          <div class="portfolio-card-title">Office Storefront Fit-Out</div>
+          <div class="portfolio-card-meta">Storefront system · Tempe, AZ · 2024</div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="portfolio-card reveal" data-category="contractor"
+           data-img="img/f20c5fd6-0662-46d7-a0e7-97ae01ecb9df.jfif"
+           data-caption="Contractor Spec Home — Full Window Package, Chandler AZ">
+        <img src="img/f20c5fd6-0662-46d7-a0e7-97ae01ecb9df.jfif"
+             alt="Contractor spec home full window package installation — Chandler AZ"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Contractor</span>
+          <div class="portfolio-card-title">Spec Home Full Package</div>
+          <div class="portfolio-card-meta">Full window package · Chandler, AZ · 2024</div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="portfolio-card reveal" data-category="commercial"
+           data-img="img/f7c0d09e-1e6a-4230-a7ae-0f73e3484d54.jfif"
+           data-caption="Commercial Build-Out — Entry Doors &amp; Curtain Wall, Gilbert AZ">
+        <img src="img/f7c0d09e-1e6a-4230-a7ae-0f73e3484d54.jfif"
+             alt="Commercial entry doors and curtain wall installation — Gilbert AZ"
+             loading="lazy" />
+        <div class="portfolio-card-body">
+          <span class="portfolio-card-tag">Commercial</span>
+          <div class="portfolio-card-title">Commercial Entry &amp; Curtain Wall</div>
+          <div class="portfolio-card-meta">Entry doors &amp; glazing · Gilbert, AZ · 2024</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Project photo">
+  <button id="lightbox-close" aria-label="Close photo">&times;</button>
+  <img id="lightbox-img" src="" alt="" />
+  <div id="lightbox-caption"></div>
+</div>
+
+<!-- ══════════════════════════════════
+     TRUST / TESTIMONIALS
+══════════════════════════════════ -->
+<section id="trust" class="section">
+  <div class="container">
+    <p class="section-label reveal" style="color:var(--blue-light)">Trusted by Builders</p>
+    <h2 class="section-title reveal">What Our Clients Say</h2>
+    <p class="section-sub reveal">Real feedback from the contractors, builders, and project managers we work with every day.</p>
+
+    <div class="trust-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-quote">"Vanguard has been our go-to window sub for three years running. They show up, they finish on time, and their installs pass inspection the first try. That's all I need."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">MR</div>
+          <div>
+            <div class="testimonial-name">Mike R.</div>
+            <div class="testimonial-role">General Contractor · Phoenix, AZ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-quote">"We build 30–40 spec homes a year. Since switching to Vanguard for windows and doors we've cut our punch-list time in half. The contract pricing is fair and predictable."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">JL</div>
+          <div>
+            <div class="testimonial-name">Jennifer L.</div>
+            <div class="testimonial-role">Residential Developer · Scottsdale, AZ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-quote">"For commercial fit-outs the coordination overhead with multiple subs is a nightmare. Vanguard handles windows and doors end-to-end so I only have one call to make. Highly recommend."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">DP</div>
+          <div>
+            <div class="testimonial-name">David P.</div>
+            <div class="testimonial-role">Commercial Project Manager · Tempe, AZ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="badges-row">
+      <div class="badge-item reveal">
+        <div class="badge-icon">
+          <svg width="24" height="24" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="badge-text">
+          <strong>AZ Licensed Contractor</strong>
+          <span>ROC # Verified</span>
+        </div>
+      </div>
+      <div class="badge-item reveal">
+        <div class="badge-icon">
+          <svg width="24" height="24" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+        </div>
+        <div class="badge-text">
+          <strong>General Liability Insured</strong>
+          <span>Certificates on request</span>
+        </div>
+      </div>
+      <div class="badge-item reveal">
+        <div class="badge-icon">
+          <svg width="24" height="24" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <div class="badge-text">
+          <strong>Workers' Comp Coverage</strong>
+          <span>Full crew covered</span>
+        </div>
+      </div>
+      <div class="badge-item reveal">
+        <div class="badge-icon">
+          <svg width="24" height="24" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="badge-text">
+          <strong>Code Compliant</strong>
+          <span>AZ energy code certified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     QUOTE FORM
+══════════════════════════════════ -->
+<section id="quote" class="section">
+  <div class="container">
+    <div class="quote-inner">
+      <div class="quote-info">
+        <p class="section-label reveal">Free Estimate</p>
+        <h2 class="reveal">Request a Quote — We Respond Within 24 Hours</h2>
+        <p class="reveal">Fill out the short form and a Vanguard representative will contact you with a detailed estimate tailored to your project. No obligation, no pressure.</p>
+        <ul class="quote-bullets">
+          <li class="reveal">Residential, commercial, and contractor projects</li>
+          <li class="reveal">Transparent pricing with no hidden fees</li>
+          <li class="reveal">Flexible scheduling to match your project timeline</li>
+          <li class="reveal">Volume and contract rates available for builders</li>
+          <li class="reveal">Licensed, insured, and inspection-ready</li>
+        </ul>
+        <div class="quote-contact-card reveal">
+          <a href="tel:+16235550100" id="phone-click-form" aria-label="Call Vanguard">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1.03h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (623) 555-0100
+          </a>
+          <a href="mailto:sales@vanguardwindowsanddoors.com" aria-label="Email Vanguard">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            sales@vanguardwindowsanddoors.com
+          </a>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <form id="quote-form" novalidate>
+          <!-- Honeypot -->
+          <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <!-- UTM hidden fields -->
+          <input type="hidden" name="utm_source" id="utm_source" />
+          <input type="hidden" name="utm_medium" id="utm_medium" />
+          <input type="hidden" name="utm_campaign" id="utm_campaign" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="project_type">Project Type *</label>
+              <select id="project_type" name="project_type" required aria-describedby="project_type_err">
+                <option value="">Select type…</option>
+                <option value="Residential">Residential</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Contractor">Contractor / Builder</option>
+              </select>
+              <span class="field-error" id="project_type_err" role="alert">Please select a project type.</span>
+            </div>
+            <div class="form-group">
+              <label for="property_type">Property Type *</label>
+              <select id="property_type" name="property_type" required aria-describedby="property_type_err">
+                <option value="">Select…</option>
+                <option value="House">House / Single-family</option>
+                <option value="Multi-family">Multi-family</option>
+                <option value="Office">Office</option>
+                <option value="Retail">Retail / Commercial</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="field-error" id="property_type_err" role="alert">Please select a property type.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="scope_estimate">Scope Estimate</label>
+            <input type="text" id="scope_estimate" name="scope_estimate" placeholder="e.g. 12 windows, 3 doors, or ~1,200 sq ft" />
+          </div>
+
+          <div class="form-group">
+            <label for="target_start_date">Target Start</label>
+            <select id="target_start_date" name="target_start_date">
+              <option value="">Select timeline…</option>
+              <option value="ASAP">ASAP</option>
+              <option value="2-4 weeks">2–4 Weeks</option>
+              <option value="1-3 months">1–3 Months</option>
+              <option value="3+ months">3+ Months / Planning</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact_name">Your Name *</label>
+              <input type="text" id="contact_name" name="contact_name" required autocomplete="name" aria-describedby="contact_name_err" placeholder="Jane Smith" />
+              <span class="field-error" id="contact_name_err" role="alert">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" aria-describedby="phone_err" placeholder="(623) 555-0000" />
+              <span class="field-error" id="phone_err" role="alert">Please enter a valid phone number.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email_err" placeholder="jane@company.com" />
+            <span class="field-error" id="email_err" role="alert">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" name="message" placeholder="Any details about your project, specific products, or questions…"></textarea>
+          </div>
+
+          <div class="consent-row">
+            <input type="checkbox" id="consent" name="consent" required aria-describedby="consent_err" />
+            <label for="consent">I agree to be contacted by Vanguard Windows and Doors about my request. View our <a href="#" style="color:var(--blue);text-decoration:underline;">Privacy Policy</a>.</label>
+          </div>
+          <span class="field-error" id="consent_err" role="alert" style="display:none;margin-bottom:12px;">Please accept the consent checkbox to continue.</span>
+
+          <button type="submit" class="form-submit-btn" id="submit-btn">Send Request</button>
+        </form>
+
+        <div id="form-success" role="status" aria-live="polite">
+          <div class="success-icon">✅</div>
+          <h3>Request Received!</h3>
+          <p>Thanks — a Vanguard representative will contact you within 24 business hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     LOCAL / MAP
+══════════════════════════════════ -->
+<section id="local" class="section">
+  <div class="container">
+    <div class="local-inner">
+      <div>
+        <p class="section-label reveal">Service Area</p>
+        <h2 class="section-title reveal">Serving the Greater Phoenix Metro</h2>
+        <p class="section-sub reveal" style="margin-bottom:32px;">From Scottsdale and Mesa to Chandler, Gilbert, Tempe, and beyond — we know the local AHJs, permit offices, and inspection requirements throughout the Valley.</p>
+        <div class="local-nap">
+          <div class="nap-item reveal">
+            <div class="nap-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="nap-text">
+              <strong>Service Area</strong>
+              <span>Greater Phoenix Metropolitan Area, AZ</span>
+            </div>
+          </div>
+          <div class="nap-item reveal">
+            <div class="nap-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1.03h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div class="nap-text">
+              <strong>Phone</strong>
+              <a href="tel:+16235550100" id="phone-click-local">(623) 555-0100</a>
+            </div>
+          </div>
+          <div class="nap-item reveal">
+            <div class="nap-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="nap-text">
+              <strong>Email</strong>
+              <a href="mailto:sales@vanguardwindowsanddoors.com">sales@vanguardwindowsanddoors.com</a>
+            </div>
+          </div>
+          <div class="nap-item reveal">
+            <div class="nap-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="nap-text">
+              <strong>Business Hours</strong>
+              <span>Mon – Fri: 7 AM – 5 PM · Sat: 8 AM – 12 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="local-map reveal" role="region" aria-label="Service area map">
+        <iframe
+          title="Vanguard Windows and Doors service area — Phoenix, AZ"
+          src="https://maps.google.com/maps?q=Phoenix,+AZ&output=embed&z=10"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="img/logo.jpg" alt="Vanguard Windows and Doors Inc." />
+        <div class="footer-brand-text">
+          <strong>Vanguard Windows and Doors Inc.</strong>
+          <span>Phoenix Area · Licensed &amp; Insured</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#why">Why Vanguard</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#trust">Testimonials</a>
+        <a href="#quote">Get a Quote</a>
+        <a href="#local">Contact</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Vanguard Windows and Doors Inc. All rights reserved.</span>
+      <span>Serving Phoenix · Scottsdale · Mesa · Chandler · Gilbert · Tempe · AZ</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════
+     SCRIPTS
+══════════════════════════════════ -->
+<script>
+  /* ── Scroll reveal ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  /* ── Portfolio filter ── */
+  const filterTabs = document.querySelectorAll('.filter-tab');
+  const portfolioCards = document.querySelectorAll('.portfolio-card');
+  filterTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      filterTabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+      const filter = tab.dataset.filter;
+      portfolioCards.forEach(card => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* ── Lightbox ── */
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+  portfolioCards.forEach(card => {
+    card.addEventListener('click', () => {
+      lightboxImg.src = card.dataset.img;
+      lightboxImg.alt = card.dataset.caption;
+      lightboxCaption.textContent = card.dataset.caption;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      trackEvent('portfolio_view', { project: card.dataset.caption });
+    });
+  });
+  function closeLightbox() { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+  document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+  /* ── UTM capture ── */
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    ['utm_source','utm_medium','utm_campaign'].forEach(key => {
+      const el = document.getElementById(key);
+      if (el && params.get(key)) el.value = params.get(key);
+    });
+  })();
+
+  /* ── Form validation & submission ── */
+  const form = document.getElementById('quote-form');
+  const submitBtn = document.getElementById('submit-btn');
+  const formSuccess = document.getElementById('form-success');
+
+  function setError(fieldId, errId, show) {
+    const field = document.getElementById(fieldId);
+    const err = document.getElementById(errId);
+    if (!field || !err) return;
+    field.classList.toggle('error', show);
+    err.classList.toggle('visible', show);
+  }
+
+  function validateForm() {
+    let valid = true;
+    const projectType = document.getElementById('project_type').value;
+    if (!projectType) { setError('project_type','project_type_err', true); valid = false; } else { setError('project_type','project_type_err', false); }
+    const propType = document.getElementById('property_type').value;
+    if (!propType) { setError('property_type','property_type_err', true); valid = false; } else { setError('property_type','property_type_err', false); }
+    const name = document.getElementById('contact_name').value.trim();
+    if (!name) { setError('contact_name','contact_name_err', true); valid = false; } else { setError('contact_name','contact_name_err', false); }
+    const phone = document.getElementById('phone').value.trim();
+    const phoneRe = /^[\d\s\(\)\-\+]{7,20}$/;
+    if (!phoneRe.test(phone)) { setError('phone','phone_err', true); valid = false; } else { setError('phone','phone_err', false); }
+    const email = document.getElementById('email').value.trim();
+    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRe.test(email)) { setError('email','email_err', true); valid = false; } else { setError('email','email_err', false); }
+    const consent = document.getElementById('consent').checked;
+    const consentErr = document.getElementById('consent_err');
+    if (!consent) { consentErr.style.display = 'block'; valid = false; } else { consentErr.style.display = 'none'; }
+    return valid;
+  }
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (document.querySelector('input[name="website"]').value) return; // honeypot
+    if (!validateForm()) return;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+    // Simulate async submission (replace with real endpoint)
+    setTimeout(() => {
+      form.style.display = 'none';
+      formSuccess.style.display = 'block';
+      trackEvent('form_submitted', {
+        project_type: document.getElementById('project_type').value,
+        contact_name: document.getElementById('contact_name').value
+      });
+    }, 900);
+  });
+
+  /* ── Phone click tracking ── */
+  ['phone-click-top','phone-click-hero','phone-click-form','phone-click-local'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', () => trackEvent('phone_click', { location: id }));
+  });
+
+  /* ── Analytics stub ── */
+  function trackEvent(name, props) {
+    if (typeof gtag === 'function') {
+      gtag('event', name, props);
+    }
+    // console.log('[analytics]', name, props); // uncomment to debug
+  }
+</script>
+
+<!-- Replace with your real GA4 tag -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script> -->
+
+</body>
+</html>
